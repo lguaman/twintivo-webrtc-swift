@@ -1,6 +1,8 @@
 # WebRTCSwiftPackage
 
-Swift Package that exposes WebRTC as a binary target for iOS and Mac Catalyst.
+Swift Package that exposes WebRTC as a binary target for iOS and tvOS.
+
+The bundled tvOS simulator slice is arm64 (Apple Silicon).
 
 ## Package Product
 

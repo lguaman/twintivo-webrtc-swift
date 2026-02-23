@@ -5,7 +5,7 @@ let package = Package(
     name: "WebRTCSwiftPackage",
     platforms: [
         .iOS(.v14),
-        .macCatalyst(.v14)
+        .tvOS(.v14)
     ],
     products: [
         .library(
